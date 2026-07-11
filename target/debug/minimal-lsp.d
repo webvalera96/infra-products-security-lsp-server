@@ -1,0 +1,1 @@
+/home/veto/src/tmp/infra-products-security-lsp-server/target/debug/minimal-lsp: /home/veto/src/tmp/infra-products-security-lsp-server/src/cmd/cli.rs /home/veto/src/tmp/infra-products-security-lsp-server/src/cmd.rs /home/veto/src/tmp/infra-products-security-lsp-server/src/main.rs

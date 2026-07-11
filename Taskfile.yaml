@@ -1,0 +1,28 @@
+version: "3"
+
+includes:
+  mock-client:
+    dir: mock_lsp_client
+    taskfile: ./mock_lsp_client/Taskfile.yaml
+
+tasks:
+  build:
+    desc: Build the minimal-lsp Rust binary
+    cmds:
+      - cargo build
+
+  build-release:
+    desc: Build the minimal-lsp Rust binary in release mode
+    cmds:
+      - cargo build --release
+
+  clean:
+    desc: Clean the minimal-lsp build artifacts
+    cmds:
+      - cargo clean
+
+  run:
+    desc: Run the LSP with debug logging
+    vars:
+    cmds:
+      - RUST_LOG=info cargo run
